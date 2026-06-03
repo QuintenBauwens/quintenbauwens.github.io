@@ -1,0 +1,81 @@
+doctype html
+html(lang='en')
+
+    head
+        meta(charset='utf-8')
+        meta(name='viewport', content='width=device-width, initial-scale=1')
+        meta(name='description', content='Privacy Policy - Quinten Bauwens')
+        meta(name='author', content='Quinten Bauwens')
+
+        title Privacy Policy - Quinten Bauwens
+
+        link(rel='icon', type='image/x-icon', href='assets/favicon.ico')
+        include includes/css.pug
+
+    body.d-flex.flex-column.h-100
+
+        main.flex-shrink-0
+
+            include includes/navbar.pug
+
+            section.py-5
+                .container.px-5
+
+                    .text-center.mb-5
+                        h1.display-5.fw-bolder
+                            span.text-gradient.d-inline Privacy Policy
+
+                    // Card 1
+                    .card.shadow.border-0.rounded-4.mb-5
+                        .card-body.p-5
+                            .row.align-items-center.gx-5
+                                .col.text-center.text-lg-start.mb-4.mb-lg-0
+                                    .bg-light.p-4.rounded-4
+                                        .text-primary.fw-bolder.mb-2 Data Collection
+                                        .small.fw-bolder Contact Form Data
+                                        .small.text-muted Portfolio Website
+                                        .small.text-muted Belgium / EU (GDPR)
+                                .col-lg-8
+                                    div I collect basic personal data such as your name, email address, phone number, and message when you use the contact form.
+
+                    // Card 2
+                    .card.shadow.border-0.rounded-4.mb-5
+                        .card-body.p-5
+                            .row.align-items-center.gx-5
+                                .col.text-center.text-lg-start.mb-4.mb-lg-0
+                                    .bg-light.p-4.rounded-4
+                                        .text-primary.fw-bolder.mb-2 Purpose
+                                        .small.fw-bolder Communication Only
+                                        .small.text-muted No marketing
+                                        .small.text-muted No tracking
+                                .col-lg-8
+                                    div This information is used solely to respond to your message and is not used for marketing or tracking purposes.
+
+                    // Card 3
+                    .card.shadow.border-0.rounded-4.mb-5
+                        .card-body.p-5
+                            .row.align-items-center.gx-5
+                                .col.text-center.text-lg-start.mb-4.mb-lg-0
+                                    .bg-light.p-4.rounded-4
+                                        .text-primary.fw-bolder.mb-2 Data Sharing
+                                        .small.fw-bolder Formspree
+                                        .small.text-muted No third parties
+                                        .small.text-muted Secure handling
+                                .col-lg-8
+                                    div Your data is only processed via Formspree and is not sold or shared with third parties.
+
+                    // Card 4
+                    .card.shadow.border-0.rounded-4.mb-5
+                        .card-body.p-5
+                            .row.align-items-center.gx-5
+                                .col.text-center.text-lg-start.mb-4.mb-lg-0
+                                    .bg-light.p-4.rounded-4
+                                        .text-primary.fw-bolder.mb-2 Your Rights
+                                        .small.fw-bolder GDPR
+                                        .small.text-muted Access & Deletion
+                                        .small.text-muted EU regulation
+                                .col-lg-8
+                                    div You can request access to or deletion of your personal data at any time by contacting me.
+
+        include includes/footer.pug
+        include includes/scripts.pug
