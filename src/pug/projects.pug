@@ -37,9 +37,21 @@ html(lang='en')
                                 .card-body.p-0
                                     .d-flex.align-items-center
                                         .p-5
-                                            h2.fw-bolder Project Name 1
-                                            p Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius at enim eum illum aperiam placeat esse? Mollitia omnis minima saepe recusandae libero, iste ad asperiores! Explicabo commodi quo itaque! Ipsam!
-                                        img.img-fluid(src='https://dummyimage.com/300x400/343a40/6c757d', alt='...')
+                                            h2.fw-bolder Homelab / Self-Hosted Infrastructure
+                                            .desc#cardDesc
+                                                p Self-managed homelab running on a dedicated Proxmox host, where multiple VMs and containers host personal services. Public access is securely exposed through a Cloudflare-managed domain and routed via an NGINX reverse proxy.
+                                                p Services such as a private media cloud (Immich) are protected with an additional authentication layer using Authelia. Access is restricted to authorized users managed via LLDAP, with enforced two-factor authentication (2FA) for enhanced security.
+                                                p The infrastructure is fully containerized using Docker, enabling consistent deployments and easy maintenance. Service availability and uptime are continuously monitored using Uptime Kuma.
+                                                p 
+                                                    span.fw-bolder Tech 
+                                                    | Proxmox, Docker, NGINX, Cloudflare, WireGuard, Authelia, LLDAP, Uptime Kuma, Linux, Networking
+
+                                            a.btn.btn-sm.btn-outline-primary.mt-3(
+                                                onclick="toggleDesc()"
+                                            )
+                                                | Read more
+                                        img.img-fluid(src='assets/projects/homelab.png', alt='Homelab')
+                            
 
                             // Project Card 2
                             .card.overflow-hidden.shadow.rounded-4.border-0
