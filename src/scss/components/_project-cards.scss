@@ -1,0 +1,10 @@
+// Project card read more
+#cardDesc {
+  max-height: 120px;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+#cardDesc.expanded {
+  max-height: 1000px; // large enough for full content
+}

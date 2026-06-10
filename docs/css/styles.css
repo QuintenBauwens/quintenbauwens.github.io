@@ -11732,3 +11732,12 @@ html {
     left: -2vw;
   }
 }
+#cardDesc {
+  max-height: 120px;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+#cardDesc.expanded {
+  max-height: 1000px;
+}
