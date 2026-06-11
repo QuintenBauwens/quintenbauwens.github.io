@@ -35,96 +35,108 @@ html(lang='en')
                             // Project Card 1
                             .card.overflow-hidden.shadow.rounded-4.border-0.mb-5
                                 .card-body.p-0
-                                    .d-flex.align-items-center
-                                        .p-5
-                                            h2.fw-bolder Homelab / Self-Hosted Infrastructure
-                                            .fst-italic
-                                                .small.text-muted 2026
-                                            .desc.cardDesc
-                                                p Built and maintain a self-hosted infrastructure platform running on a dedicated Proxmox host, providing secure access to multiple services through centralized authentication and reverse proxying.
+                                    .row.g-0.align-items-center
+                                        .col-lg-8
+                                            .p-5
+                                                h2.fw-bolder Homelab / Self-Hosted Infrastructure
+                                                .fst-italic
+                                                    .small.text-muted 2026
+                                                .desc.cardDesc
+                                                    p Built and maintain a self-hosted infrastructure platform running on a dedicated Proxmox host, providing secure access to multiple services through centralized authentication and reverse proxying.
 
-                                                h5.fw-bolder Key Achievements
-                                                ul
-                                                    li Hosted 7+ containerized services using Docker
-                                                    li Implemented centralized identity and access management with Authelia and LDAP
-                                                    li Secured remote access through WireGuard VPN
-                                                    li Configured Cloudflare and NGINX reverse proxy for secure service exposure and routing
-                                                    li Implemented automated backup schedules for critical services and data
-                                                    li Designed a ZFS-backed storage solution for photo and media services
-                                                    li Monitored service availability and health using Uptime Kuma, achieving 99.91% uptime over the past year
-                                                
-                                                .divider-space
+                                                    h5.fw-bolder Key Achievements
+                                                    ul
+                                                        li Hosted 7+ containerized services using Docker
+                                                        li Implemented centralized identity and access management with Authelia and LDAP
+                                                        li Secured remote access through WireGuard VPN
+                                                        li Configured Cloudflare and NGINX reverse proxy for secure service exposure and routing
+                                                        li Implemented automated backup schedules for critical services and data
+                                                        li Designed a ZFS-backed storage solution for photo and media services
+                                                        li Monitored service availability and health using Uptime Kuma, achieving 99.91% uptime over the past year
+                                                    
+                                                    .divider-space
 
-                                                h5.fw-bolder Tech stack
-                                                .tech-stack
-                                                    span.tech-tag Proxmox
-                                                    span.tech-tag Docker
-                                                    span.tech-tag NGINX
-                                                    span.tech-tag Cloudflare
-                                                    span.tech-tag WireGuard
-                                                    span.tech-tag Authelia
-                                                    span.tech-tag LDAP
-                                                    span.tech-tag Uptime Kuma
-                                                    span.tech-tag Linux
-                                                    span.tech-tag Networking
-                                                    span.tech-tag Immich
+                                                    h5.fw-bolder Tech stack
+                                                    .tech-stack
+                                                        span.tech-tag Proxmox
+                                                        span.tech-tag Docker
+                                                        span.tech-tag NGINX
+                                                        span.tech-tag Cloudflare
+                                                        span.tech-tag WireGuard
+                                                        span.tech-tag Authelia
+                                                        span.tech-tag LDAP
+                                                        span.tech-tag Uptime Kuma
+                                                        span.tech-tag Linux
+                                                        span.tech-tag Networking
+                                                        span.tech-tag Immich
 
-                                            a.btn.btn-sm.btn-outline-primary.mt-3(
-                                                onclick="toggleDesc(this)"
-                                            )
-                                                | Read more
-                                        img.img-fluid(src='assets/projects/homelab.png', alt='Homelab')
+                                                a.btn.btn-sm.btn-outline-primary.mt-3(
+                                                    onclick="toggleDesc(this)"
+                                                )
+                                                    | Read more
+                                        .col-lg-4
+                                            .project-image-container
+                                                img.project-image(
+                                                    src='assets/projects/homelab.png',
+                                                    alt='Homelab'
+                                                )
 
                             // Project Card 2
                             .card.overflow-hidden.shadow.rounded-4.border-0.mb-5
                                 .card-body.p-0
-                                    .d-flex.align-items-center
-                                        .p-5
-                                            h2.fw-bolder Industrial IoT Companion Application
-                                            .fst-italic
-                                                .small.text-muted 2026
-                                            .desc.cardDesc
-                                                p Developed a cloud-hosted mobile application for a real external industrial client, enabling users to monitor and interact with industrial equipment data in real time as part of a multidisciplinary Agile development team.
+                                    .row.g-0.align-items-center
+                                        .col-lg-8
+                                            .p-5
+                                                h2.fw-bolder Industrial IoT Companion Application
+                                                .fst-italic
+                                                    .small.text-muted 2026
+                                                .desc.cardDesc
+                                                    p Developed a cloud-hosted mobile application for a real external industrial client, enabling users to monitor and interact with industrial equipment data in real time as part of a multidisciplinary Agile development team.
 
-                                                h5.fw-bolder Key Achievements
-                                                ul
-                                                    li Developed MQTT-based real-time communication between the Ansomatic software and the application
-                                                    li Integrated SignalR to deliver live equipment status and telemetry updates
-                                                    li Deployed and managed frontend infrastructure on Google Cloud Platform (GCP)
-                                                    li Provisioned and maintained cloud infrastructure using Terraform
-                                                    li Implemented CI/CD pipelines to streamline development and deployment workflows
-                                                    li Assisted with cloud cost monitoring and resource optimization
-                                                    li Collaborated with developers, designers, and stakeholders in an Agile environment
+                                                    h5.fw-bolder Key Achievements
+                                                    ul
+                                                        li Developed MQTT-based real-time communication between the Ansomatic software and the application
+                                                        li Integrated SignalR to deliver live equipment status and telemetry updates
+                                                        li Deployed and managed frontend infrastructure on Google Cloud Platform (GCP)
+                                                        li Provisioned and maintained cloud infrastructure using Terraform
+                                                        li Implemented CI/CD pipelines to streamline development and deployment workflows
+                                                        li Assisted with cloud cost monitoring and resource optimization
+                                                        li Collaborated with developers, designers, and stakeholders in an Agile environment
 
-                                                .divider-space
+                                                    .divider-space
 
-                                                h5.fw-bolder Tech stack
-                                                .tech-stack
-                                                    span.tech-tag GCP
-                                                    span.tech-tag Terraform
-                                                    span.tech-tag CI/CD 
-                                                    span.tech-tag Docker
-                                                    span.tech-tag MQTT
-                                                    span.tech-tag SignalR
-                                                    span.tech-tag Linux
+                                                    h5.fw-bolder Tech stack
+                                                    .tech-stack
+                                                        span.tech-tag GCP
+                                                        span.tech-tag Terraform
+                                                        span.tech-tag CI/CD 
+                                                        span.tech-tag Docker
+                                                        span.tech-tag MQTT
+                                                        span.tech-tag SignalR
+                                                        span.tech-tag Linux
 
-                                                .divider-space
+                                                    .divider-space
 
-                                                h5.fw-bolder Links
-                                                ul
-                                                    li
-                                                        a(href='https://www.ansomat.com' target='_blank') Ansomat website
-                                                    li
-                                                        a(href='https://prod-116208873334.europe-west1.run.app/' target='_blank') Ansomat WebApp
-                                                        span.demo-note (Limited functionality: backend services are only accessible from the development network.)
-                                                    li
-                                                        a(href='https://www.figma.com/proto/Z2LtqLXln5PEMU9zV3o7YV/Design--Copy-?node-id=58-650&p=f&t=eacMcNZdgn3LxT2q-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=49%3A437&show-proto-sidebar=1' target='_blank') Ansomat WebApp Figma Prototype
+                                                    h5.fw-bolder Links
+                                                    ul
+                                                        li
+                                                            a(href='https://www.ansomat.com' target='_blank') Ansomat website
+                                                        li
+                                                            a(href='https://prod-116208873334.europe-west1.run.app/' target='_blank') Ansomat WebApp
+                                                            span.demo-note (Limited functionality: backend services are only accessible from the development network.)
+                                                        li
+                                                            a(href='https://www.figma.com/proto/Z2LtqLXln5PEMU9zV3o7YV/Design--Copy-?node-id=58-650&p=f&t=eacMcNZdgn3LxT2q-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=49%3A437&show-proto-sidebar=1' target='_blank') Ansomat WebApp Figma Prototype
 
-                                            a.btn.btn-sm.btn-outline-primary.mt-3(
-                                                onclick="toggleDesc(this)"
-                                            )
-                                                | Read more
-                                        img.img-fluid(src='assets/projects/ansomat-2026.jpg', alt='Ansomat')
+                                                a.btn.btn-sm.btn-outline-primary.mt-3(
+                                                    onclick="toggleDesc(this)"
+                                                )
+                                                    | Read more
+                                        .col-lg-4
+                                            .project-image-container
+                                                img.project-image(
+                                                    src='assets/projects/ansomat-2026.jpg',
+                                                    alt='Ansomat'
+                                                )
 
             // Call to action section
             section.py-5.bg-gradient-primary-to-secondary.text-white

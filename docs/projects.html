@@ -45,88 +45,96 @@
                             <!-- Project Card 1-->
                             <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
                                 <div class="card-body p-0">
-                                    <div class="d-flex align-items-center">
-                                        <div class="p-5">
-                                            <h2 class="fw-bolder">Homelab / Self-Hosted Infrastructure</h2>
-                                            <div class="fst-italic"><div class="small text-muted">2026</div></div>
-                                            <div class="desc cardDesc">
-                                                <p>Built and maintain a self-hosted infrastructure platform running on a dedicated Proxmox host, providing secure access to multiple services through centralized authentication and reverse proxying.</p>
-                                                <h5 class="fw-bolder">Key Achievements</h5>
-                                                <ul>
-                                                    <li>Hosted 7+ containerized services using Docker</li>
-                                                    <li>Implemented centralized identity and access management with Authelia and LDAP</li>
-                                                    <li>Secured remote access through WireGuard VPN</li>
-                                                    <li>Configured Cloudflare and NGINX reverse proxy for secure service exposure and routing</li>
-                                                    <li>Implemented automated backup schedules for critical services and data</li>
-                                                    <li>Designed a ZFS-backed storage solution for photo and media services</li>
-                                                    <li>Monitored service availability and health using Uptime Kuma, achieving 99.91% uptime over the past year</li>
-                                                </ul>
-                                                <div class="divider-space"></div>
-                                                <h5 class="fw-bolder">Tech stack</h5>
-                                                <div class="tech-stack">
-                                                    <span class="tech-tag">Proxmox</span>
-                                                    <span class="tech-tag">Docker</span>
-                                                    <span class="tech-tag">NGINX</span>
-                                                    <span class="tech-tag">Cloudflare</span>
-                                                    <span class="tech-tag">WireGuard</span>
-                                                    <span class="tech-tag">Authelia</span>
-                                                    <span class="tech-tag">LDAP</span>
-                                                    <span class="tech-tag">Uptime Kuma</span>
-                                                    <span class="tech-tag">Linux</span>
-                                                    <span class="tech-tag">Networking</span>
-                                                    <span class="tech-tag">Immich</span>
+                                    <div class="row g-0 align-items-center">
+                                        <div class="col-lg-8">
+                                            <div class="p-5">
+                                                <h2 class="fw-bolder">Homelab / Self-Hosted Infrastructure</h2>
+                                                <div class="fst-italic"><div class="small text-muted">2026</div></div>
+                                                <div class="desc cardDesc">
+                                                    <p>Built and maintain a self-hosted infrastructure platform running on a dedicated Proxmox host, providing secure access to multiple services through centralized authentication and reverse proxying.</p>
+                                                    <h5 class="fw-bolder">Key Achievements</h5>
+                                                    <ul>
+                                                        <li>Hosted 7+ containerized services using Docker</li>
+                                                        <li>Implemented centralized identity and access management with Authelia and LDAP</li>
+                                                        <li>Secured remote access through WireGuard VPN</li>
+                                                        <li>Configured Cloudflare and NGINX reverse proxy for secure service exposure and routing</li>
+                                                        <li>Implemented automated backup schedules for critical services and data</li>
+                                                        <li>Designed a ZFS-backed storage solution for photo and media services</li>
+                                                        <li>Monitored service availability and health using Uptime Kuma, achieving 99.91% uptime over the past year</li>
+                                                    </ul>
+                                                    <div class="divider-space"></div>
+                                                    <h5 class="fw-bolder">Tech stack</h5>
+                                                    <div class="tech-stack">
+                                                        <span class="tech-tag">Proxmox</span>
+                                                        <span class="tech-tag">Docker</span>
+                                                        <span class="tech-tag">NGINX</span>
+                                                        <span class="tech-tag">Cloudflare</span>
+                                                        <span class="tech-tag">WireGuard</span>
+                                                        <span class="tech-tag">Authelia</span>
+                                                        <span class="tech-tag">LDAP</span>
+                                                        <span class="tech-tag">Uptime Kuma</span>
+                                                        <span class="tech-tag">Linux</span>
+                                                        <span class="tech-tag">Networking</span>
+                                                        <span class="tech-tag">Immich</span>
+                                                    </div>
                                                 </div>
+                                                <a class="btn btn-sm btn-outline-primary mt-3" onclick="toggleDesc(this)">Read more</a>
                                             </div>
-                                            <a class="btn btn-sm btn-outline-primary mt-3" onclick="toggleDesc(this)">Read more</a>
                                         </div>
-                                        <img class="img-fluid" src="assets/projects/homelab.png" alt="Homelab" />
+                                        <div class="col-lg-4">
+                                            <div class="project-image-container"><img class="project-image" src="assets/projects/homelab.png" alt="Homelab" /></div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
                             <!-- Project Card 2-->
                             <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
                                 <div class="card-body p-0">
-                                    <div class="d-flex align-items-center">
-                                        <div class="p-5">
-                                            <h2 class="fw-bolder">Industrial IoT Companion Application</h2>
-                                            <div class="fst-italic"><div class="small text-muted">2026</div></div>
-                                            <div class="desc cardDesc">
-                                                <p>Developed a cloud-hosted mobile application for a real external industrial client, enabling users to monitor and interact with industrial equipment data in real time as part of a multidisciplinary Agile development team.</p>
-                                                <h5 class="fw-bolder">Key Achievements</h5>
-                                                <ul>
-                                                    <li>Developed MQTT-based real-time communication between the Ansomatic software and the application</li>
-                                                    <li>Integrated SignalR to deliver live equipment status and telemetry updates</li>
-                                                    <li>Deployed and managed frontend infrastructure on Google Cloud Platform (GCP)</li>
-                                                    <li>Provisioned and maintained cloud infrastructure using Terraform</li>
-                                                    <li>Implemented CI/CD pipelines to streamline development and deployment workflows</li>
-                                                    <li>Assisted with cloud cost monitoring and resource optimization</li>
-                                                    <li>Collaborated with developers, designers, and stakeholders in an Agile environment</li>
-                                                </ul>
-                                                <div class="divider-space"></div>
-                                                <h5 class="fw-bolder">Tech stack</h5>
-                                                <div class="tech-stack">
-                                                    <span class="tech-tag">GCP</span>
-                                                    <span class="tech-tag">Terraform</span>
-                                                    <span class="tech-tag">CI/CD</span>
-                                                    <span class="tech-tag">Docker</span>
-                                                    <span class="tech-tag">MQTT</span>
-                                                    <span class="tech-tag">SignalR</span>
-                                                    <span class="tech-tag">Linux</span>
+                                    <div class="row g-0 align-items-center">
+                                        <div class="col-lg-8">
+                                            <div class="p-5">
+                                                <h2 class="fw-bolder">Industrial IoT Companion Application</h2>
+                                                <div class="fst-italic"><div class="small text-muted">2026</div></div>
+                                                <div class="desc cardDesc">
+                                                    <p>Developed a cloud-hosted mobile application for a real external industrial client, enabling users to monitor and interact with industrial equipment data in real time as part of a multidisciplinary Agile development team.</p>
+                                                    <h5 class="fw-bolder">Key Achievements</h5>
+                                                    <ul>
+                                                        <li>Developed MQTT-based real-time communication between the Ansomatic software and the application</li>
+                                                        <li>Integrated SignalR to deliver live equipment status and telemetry updates</li>
+                                                        <li>Deployed and managed frontend infrastructure on Google Cloud Platform (GCP)</li>
+                                                        <li>Provisioned and maintained cloud infrastructure using Terraform</li>
+                                                        <li>Implemented CI/CD pipelines to streamline development and deployment workflows</li>
+                                                        <li>Assisted with cloud cost monitoring and resource optimization</li>
+                                                        <li>Collaborated with developers, designers, and stakeholders in an Agile environment</li>
+                                                    </ul>
+                                                    <div class="divider-space"></div>
+                                                    <h5 class="fw-bolder">Tech stack</h5>
+                                                    <div class="tech-stack">
+                                                        <span class="tech-tag">GCP</span>
+                                                        <span class="tech-tag">Terraform</span>
+                                                        <span class="tech-tag">CI/CD</span>
+                                                        <span class="tech-tag">Docker</span>
+                                                        <span class="tech-tag">MQTT</span>
+                                                        <span class="tech-tag">SignalR</span>
+                                                        <span class="tech-tag">Linux</span>
+                                                    </div>
+                                                    <div class="divider-space"></div>
+                                                    <h5 class="fw-bolder">Links</h5>
+                                                    <ul>
+                                                        <li><a href="https://www.ansomat.com" target="_blank">Ansomat website</a></li>
+                                                        <li>
+                                                            <a href="https://prod-116208873334.europe-west1.run.app/" target="_blank">Ansomat WebApp</a>
+                                                            <span class="demo-note">(Limited functionality: backend services are only accessible from the development network.)</span>
+                                                        </li>
+                                                        <li><a href="https://www.figma.com/proto/Z2LtqLXln5PEMU9zV3o7YV/Design--Copy-?node-id=58-650&amp;p=f&amp;t=eacMcNZdgn3LxT2q-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=49%3A437&amp;show-proto-sidebar=1" target="_blank">Ansomat WebApp Figma Prototype</a></li>
+                                                    </ul>
                                                 </div>
-                                                <div class="divider-space"></div>
-                                                <h5 class="fw-bolder">Links</h5>
-                                                <ul>
-                                                    <li><a href="https://www.ansomat.com" target="_blank">Ansomat website</a></li>
-                                                    <li>
-                                                        <a href="https://prod-116208873334.europe-west1.run.app/" target="_blank">Ansomat WebApp</a>
-                                                        <span class="demo-note">(Limited functionality: backend services are only accessible from the development network.)</span>
-                                                    </li>
-                                                    <li><a href="https://www.figma.com/proto/Z2LtqLXln5PEMU9zV3o7YV/Design--Copy-?node-id=58-650&amp;p=f&amp;t=eacMcNZdgn3LxT2q-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=49%3A437&amp;show-proto-sidebar=1" target="_blank">Ansomat WebApp Figma Prototype</a></li>
-                                                </ul>
+                                                <a class="btn btn-sm btn-outline-primary mt-3" onclick="toggleDesc(this)">Read more</a>
                                             </div>
-                                            <a class="btn btn-sm btn-outline-primary mt-3" onclick="toggleDesc(this)">Read more</a>
                                         </div>
-                                        <img class="img-fluid" src="assets/projects/ansomat-2026.jpg" alt="Ansomat" />
+                                        <div class="col-lg-4">
+                                            <div class="project-image-container"><img class="project-image" src="assets/projects/ansomat-2026.jpg" alt="Ansomat" /></div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>

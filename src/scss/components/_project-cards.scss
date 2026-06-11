@@ -54,3 +54,35 @@
 .divider-space {
   margin-top: 1.5rem;
 }
+
+.project-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    width: 100%;
+    padding: 2rem;
+}
+
+.project-image {
+    max-width: 300px;
+    max-height: 400px;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+}
+
+@media (max-width: 991px) {
+    .project-image-container {
+        padding-top: 0;
+        padding-bottom: 2rem;
+    }
+
+    .project-image {
+      height: auto;
+        max-width: 300px;
+        max-height: 400px;
+    }
+}
