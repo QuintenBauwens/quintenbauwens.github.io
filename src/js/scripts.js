@@ -1,12 +1,12 @@
 // This file is intentionally blank
 // Use this file to add JavaScript to your project
-function toggleDesc() {
-    const el = document.getElementById("cardDesc");
-    const btn = event.target;
+function toggleDesc(btn) {
+    const card = btn.closest(".card");
+    const desc = card.querySelector(".cardDesc");
 
-    el.classList.toggle("expanded");
+    desc.classList.toggle("expanded");
 
-    btn.innerText = el.classList.contains("expanded")
+    btn.innerText = desc.classList.contains("expanded")
         ? "Show less"
         : "Read more";
 }
