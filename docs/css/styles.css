@@ -11741,3 +11741,7 @@ html {
 #cardDesc.expanded {
   max-height: 1000px;
 }
+
+.cert-card {
+  min-height: 180px;
+}
