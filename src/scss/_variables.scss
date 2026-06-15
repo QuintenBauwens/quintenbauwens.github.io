@@ -1,12 +1,16 @@
 // Variables
 
 // Override Bootstrap Colors
-$blue: #1e30f3;
-$pink: #e21e80;
+$blue: #973eeb; //#a016e0
+$indigo: #2564eb8c; //#2563eb
+$purple: #2dd4bed5; //#5bf6c2
+
 
 // Redefine Bootstrap State Colors
 $primary: $blue;
-$secondary: $pink;
+$secondary: $purple;
+
+$gradient-middle: $indigo;
 
 // Bootstrap Variable Functions
 $enable-negative-margins: true;
